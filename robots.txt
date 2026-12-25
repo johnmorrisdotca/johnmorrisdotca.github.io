@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://johnmorrisdotca.github.io/sitemap-index.xml
