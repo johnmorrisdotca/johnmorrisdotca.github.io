@@ -3,113 +3,323 @@
   <head>
     <meta charset="utf-8" />
     <meta name="google-site-verification" content="ruhbxNDbKDK495ooizUOsdPzeQFtzRwS9-Lc32X0bWE" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>Packages / パッケージ</title>
     <link rel="canonical" href="https://johnmorrisdotca.github.io/" />
     <meta name="description" content="Open-source packages for games, Japanese text, maps, the sky and more, each with a demo and documentation." />
-    <style>:root { color-scheme: light dark; } body { font: 1rem/1.5 system-ui, sans-serif; max-width: 42rem; margin: 0 auto; padding: 1rem; } li { margin-bottom: 0.75rem; } li p { margin: 0; }</style>
+    <link rel="stylesheet" href="family.css" />
+    <link rel="stylesheet" href="packages.css" />
   </head>
   <body>
     <main>
-      <h1>Packages / <span lang="ja">パッケージ</span></h1>
-      <p>Each package has a site of its own.</p>
-      <p lang="ja">パッケージごとに専用のサイトがあります。</p>
-      <h2>Text tools / <span lang="ja">テキストツール</span></h2>
-      <ul>
-        <li><a href="https://johnmorrisdotca.github.io/hikidashi/">Hikidashi <span lang="ja">引き出し</span></a><p>Small tools for Japanese text: era dates, kanji numerals, readings and sentence difficulty.</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/kirimoji/">Kirimoji <span lang="ja">切り文字</span></a><p>Japanese text split into words, with readings, dictionary forms, parts of speech and furigana, from a 1.5 MB download.</p><p lang="ja">日本語の文章を単語に分け、読み、辞書形、品詞を調べます。ふりがなとローマ字も出せます。ダウンロードは1.5 MBです。</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/ludishtein/">Ludishtein <span lang="ja">ルーディシュタイン</span></a><p>The closest word in a long list, in microseconds, with near-duplicates, similarity scores and differences between two strings.</p><p lang="ja">長いリストから、いちばん近い単語を数マイクロ秒で探します。重複チェック、類似度のスコア、二つの文字列の違いの表示もできます。</p></li>
-      </ul>
-      <h2>Developer tools / <span lang="ja">開発ツール</span></h2>
-      <ul>
-        <li><a href="https://johnmorrisdotca.github.io/nanori/">Nanori <span lang="ja">名乗り</span></a><p>Japanese names for test data, weighted by real frequency.</p><p lang="ja">テストデータ用の日本人の名前を、実在する名前から作ります。よくある名前ほど出やすくなっています。読み・ローマ字・生まれた時代つきで、名前を扱うのに便利な関数もあります。</p></li>
-        <li><a href="https://spxis.github.io/rest-in-pieces/">REST in Pieces <span lang="ja">レスト・イン・ピーシーズ</span></a><p>Seeded test data and REST APIs for frontend development, with simulated latency and errors.</p><p lang="ja">フロントエンド開発向けの、シード値で再現できるテストデータとREST API（遅延・エラーの再現つき）。</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/sumilabu-client/">SumiLabu Client <span lang="ja">スミラブ・クライアント</span></a><p>A client for the SumiLabu ticket board and telemetry, with typed calls, a sender whose errors never stop your program, and the sumilabu-task command.</p><p lang="ja">SumiLabuのチケットボードとテレメトリー用のクライアントです。型の付いた呼び出し、失敗しても呼び出し元を止めない送信機能、sumilabu-taskコマンドがあります。</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/tane/">Tane <span lang="ja">種</span></a><p>Seeded random numbers and daily seeds, the same in every browser and on every server.</p></li>
-      </ul>
-      <h2>Countries &amp; places / <span lang="ja">国と地域</span></h2>
-      <ul>
-        <li><a href="https://johnmorrisdotca.github.io/address-plus/">Address Plus <span lang="ja">アドレスプラス</span></a><p>Parse, check and format postal addresses of the United States, Canada, Japan and other countries.</p><p lang="ja">アメリカ、カナダ、日本など、各国の住所を解析・検証・整形。</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/chikyu-earth/">Chikyu Earth <span lang="ja">地球</span></a><p>A line-drawn globe that rotates at the Earth's real speed, with an optional realistic view from space and markers for any place.</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/chizu/">Chizu <span lang="ja">地図</span></a><p>Maps of the world and of countries' regions, in English and Japanese, with a quiz and callouts.</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/hata/">Hata <span lang="ja">旗</span></a><p>Country and regional flags as SVG, at their true proportions and keyed by ISO code.</p><p lang="ja">国と行政区画の旗を、実際の縦横比のSVGで収録。ISOコードで引けます。</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/kinshu/">Kinshu <span lang="ja">金種</span></a><p>The world's currencies: names, symbols, coins and notes, where each is used, and daily exchange rates.</p><p lang="ja">世界の通貨を、名前・記号・硬貨・紙幣・使われている国と、毎日の為替レートつきで収録。</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/kuni/">Kuni <span lang="ja">国</span></a><p>Countries and their regions, with ISO codes and names in English and Japanese.</p><p lang="ja">世界の国と行政区画を、ISOコードと英語・日本語の名称つきで収録。</p></li>
-      </ul>
-      <h2>Language / <span lang="ja">ことばと文字</span></h2>
-      <ul>
-        <li><a href="https://johnmorrisdotca.github.io/bushu/">Bushu <span lang="ja">部首</span></a><p>Find a kanji by the parts it is made of.</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/hikidashi/">Hikidashi <span lang="ja">引き出し</span></a><p>Small tools for Japanese text: era dates, kanji numerals, readings and sentence difficulty.</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/jisho/">Jisho <span lang="ja">辞書</span></a><p>Japanese words, looked up by reading or written form, and the grades, JLPT levels, readings and look-alike pairs of 2,999 kanji.</p><p lang="ja">日本語の単語を読みや表記から引け、2,999字の漢字の学年、JLPTレベル、読み、形の似た漢字の組も収録。</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/kirimoji/">Kirimoji <span lang="ja">切り文字</span></a><p>Japanese text split into words, with readings, dictionary forms, parts of speech and furigana, from a 1.5 MB download.</p><p lang="ja">日本語の文章を単語に分け、読み、辞書形、品詞を調べます。ふりがなとローマ字も出せます。ダウンロードは1.5 MBです。</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/kotoba/">Kotoba <span lang="ja">言葉</span></a><p>Word lists and word-game rules in English, French, German and Japanese.</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/nanori/">Nanori <span lang="ja">名乗り</span></a><p>Japanese names for test data, weighted by real frequency.</p><p lang="ja">テストデータ用の日本人の名前を、実在する名前から作ります。よくある名前ほど出やすくなっています。読み・ローマ字・生まれた時代つきで、名前を扱うのに便利な関数もあります。</p></li>
-      </ul>
-      <h2>Icons &amp; drawings / <span lang="ja">アイコンとイラスト</span></h2>
-      <ul>
-        <li><a href="https://johnmorrisdotca.github.io/dougu-sports/">Dougu Sports <span lang="ja">道具</span></a><p>Sports emblems as SVG: trophies, medals, crests, and the ball and gear of every sport, with optional 3D rotation.</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/hako-devices/">Hako Devices <span lang="ja">箱</span></a><p>Line drawings and 3D views of computers, phones, consoles and NAS boxes, based on published dimensions.</p><p lang="ja">公開された寸法から、コンピューター、スマートフォン、ゲーム機、NASの線画と3Dビューを描きます。</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/hata/">Hata <span lang="ja">旗</span></a><p>Country and regional flags as SVG, at their true proportions and keyed by ISO code.</p><p lang="ja">国と行政区画の旗を、実際の縦横比のSVGで収録。ISOコードで引けます。</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/kamon-crests/">Kamon Crests <span lang="ja">家紋</span></a><p>Japanese family crests as SVG, drawn from their geometric construction, searchable by part, with an animation of the construction.</p><p lang="ja">日本の家紋を、割付から描いたSVGで収録。構成部品で検索でき、作図の過程をアニメーションで見られます。</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/kamon-font/">Kamon Font <span lang="ja">家紋フォント</span></a><p>Japanese family crests as an installable font and small web fonts, with a search and a builder.</p><p lang="ja">日本の家紋を収録したフォントです。パソコンにインストールでき、ウェブ用の小さなフォントもあります。検索と、家紋を並べるツールも付いています。</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/koyomi-calendars/">Koyomi Calendars <span lang="ja">暦</span></a><p>Calendar-page icons and full months as SVG, in light and dark, with a page that turns from one day to the next.</p></li>
-      </ul>
-      <h2>Fonts / <span lang="ja">フォント</span></h2>
-      <ul>
-        <li><a href="https://johnmorrisdotca.github.io/asanova/">Asanova <span lang="ja">アサノヴァ</span></a><p>A single-case display font in two weights for Latin letters, hiragana and katakana, inspired by NASA's 1975 lettering.</p><p lang="ja">欧文（大文字のみ）、ひらがな、カタカナがそろった見出し用書体で、太さは2種類あります。NASAの1975年の文字デザインをヒントにしています。</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/dotastra/">Dotastra <span lang="ja">ドタストラ</span></a><p>A cipher-like alphabet of bars and round dots, A to Z and 0 to 9, in two font families of nine weights each.</p><p lang="ja">棒と丸い点だけでできた、暗号のようなアルファベットのフォントです。A から Z と 0 から 9 を2つの書体で用意していて、それぞれ9つの太さがあります。</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/kamon-font/">Kamon Font <span lang="ja">家紋フォント</span></a><p>Japanese family crests as an installable font and small web fonts, with a search and a builder.</p><p lang="ja">日本の家紋を収録したフォントです。パソコンにインストールでき、ウェブ用の小さなフォントもあります。検索と、家紋を並べるツールも付いています。</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/michroma-jp/">Microma JP <span lang="ja">ミクロマ</span></a><p>A wide display font with Latin letters, hiragana and katakana, for ship names, hull markings and planet labels.</p><p lang="ja">欧文、ひらがな、カタカナがそろった横長の見出し用書体で、船名や船体の文字、惑星名に使えます。</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/moji-editor/">Moji Editor <span lang="ja">文字エディター</span></a><p>An open-source glyph editor for fonts drawn from code: drag the lines and curves of a letter, compare drafts and make comparison sheets.</p><p lang="ja">コードで描くフォントのための、オープンソースのエディターです。文字の線や曲線をドラッグして直したり、下書きを比べたり、比較用の画像を作ったりできます。</p></li>
-      </ul>
-      <h2>Sports / <span lang="ja">スポーツ</span></h2>
-      <ul>
-        <li><a href="https://johnmorrisdotca.github.io/dougu-sports/">Dougu Sports <span lang="ja">道具</span></a><p>Sports emblems as SVG: trophies, medals, crests, and the ball and gear of every sport, with optional 3D rotation.</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/kyogijo-stadiums/">Kyogijo Stadiums <span lang="ja">競技場</span></a><p>Sports fields, rinks, courts and ballparks drawn to scale as SVG, with the teams and the score on them.</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/meigen-sports/">Meigen Sports <span lang="ja">名言</span></a><p>Sports quotations and on-this-day history.</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/senshu-jerseys/">Senshu Jerseys <span lang="ja">選手</span></a><p>Sports jerseys, sweaters, kits, caps, helmets and retired-number banners as SVG, front and back, with optional 2.5D rotation.</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/taisen-brackets/">Taisen Brackets <span lang="ja">対戦</span></a><p>Tournament brackets for any sport, drawn as SVG from a list of matches.</p></li>
-      </ul>
-      <h2>Space Program X / <span lang="ja">Space Program X</span></h2>
-      <ul>
-        <li><a href="https://johnmorrisdotca.github.io/chikyu-earth/">Chikyu Earth <span lang="ja">地球</span></a><p>A line-drawn globe that rotates at the Earth's real speed, with an optional realistic view from space and markers for any place.</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/hoshi-stars/">Hoshi Stars <span lang="ja">星</span></a><p>The stars you can see without a telescope, with names, colours and distances, the constellations with their lines and boundaries, and the Messier objects, drawn on any of seven sky maps.</p><p lang="ja">肉眼で見える星の名前・色・距離、星座の線と境界、メシエ天体を収録。7種類の星図で描けます。</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/uchusen-rockets/">Uchusen Rockets <span lang="ja">宇宙船</span></a><p>Rockets drawn from sourced dimensions, as line drawings and 3D views that you can rotate and take apart, with a check that the parts of a rocket fit together.</p><p lang="ja">出典つきの寸法をもとに、ロケットを線画と3Dで描きます。回したり分解したりでき、部品どうしがきちんと組み合うかも確かめられます。</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/wakusei-planets/">Wakusei Planets <span lang="ja">惑星</span></a><p>The Sun, the planets and their moons, as line drawings, shaded drawings and painted surface maps, with their real sizes, tilt and rotation.</p><p lang="ja">太陽・惑星・衛星を、線画・陰影つきの絵・表面の地図で描きます。実際の大きさ・傾き・自転つき。</p></li>
-      </ul>
-      <h2>Games — board / <span lang="ja">ボードゲーム</span></h2>
-      <ul>
-        <li><a href="https://johnmorrisdotca.github.io/domino/">Domino <span lang="ja">ドミノ</span></a><p>Dominoes and Mexican Train.</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/gunjin/">Gunjin <span lang="ja">軍人</span></a><p>Five strategy games with hidden ranks, played by passing one device.</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/narabe/">Narabe <span lang="ja">並べ</span></a><p>One rules engine for abstract board games, from gomoku and Reversi to Go and checkers.</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/sugoroku/">Sugoroku <span lang="ja">双六</span></a><p>Backgammon and its variants, with the doubling cube and match play.</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/tenka/">Tenka <span lang="ja">天下</span></a><p>A world conquest game for two to six players, on a map of the real world.</p></li>
-      </ul>
-      <h2>Games — cards &amp; tiles / <span lang="ja">カードと牌のゲーム</span></h2>
-      <ul>
-        <li><a href="https://johnmorrisdotca.github.io/fuda-cards/">Fuda Cards <span lang="ja">札</span></a><p>Frames for collectible cards, with real thickness, foil, stacks, wear and a binder, as two web components.</p><p lang="ja">コレクション用のカード枠。実物のような厚み、箔押し、カードの山、使い込んだ傷み、バインダーを、2つのWebコンポーネントで再現します。</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/hitotsu/">Hitotsu <span lang="ja">一つ</span></a><p>A shedding game with coloured cards for two to eight players, with common house rules.</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/jarajara/">Jarajara <span lang="ja">ジャラジャラ</span></a><p>Mahjong tiles as SVG, stacked layouts, and the tile-matching solitaire Awase.</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/kumimoji/">Kumimoji <span lang="ja">組み文字</span></a><p>A fast crossword tile game in English and Japanese kana.</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/toranpu/">Toranpu <span lang="ja">トランプ</span></a><p>A deck of playing cards, card games with computer players, and solitaire games.</p></li>
-      </ul>
-      <h2>Games — puzzles / <span lang="ja">パズルゲーム</span></h2>
-      <ul>
-        <li><a href="https://johnmorrisdotca.github.io/houseki/">Houseki <span lang="ja">宝石</span></a><p>Gem and stone matching puzzles: falling triplets, stone collapse, colour chains and gem swap.</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/jirai/">Jirai <span lang="ja">地雷</span></a><p>Minesweeper on shaped grids with verified no-guess boards.</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/karakuri/">Karakuri <span lang="ja">からくり</span></a><p>Eight hyper-casual puzzle games, some of them physics: draw a shield, pull pins, cut ropes, slide blocks, pour tubes.</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/kazu/">Kazu <span lang="ja">数</span></a><p>Grid number puzzles: Sudoku and its variants, Futoshiki and Skyscrapers.</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/kyuubu/">Kyuubu <span lang="ja">キューブ</span></a><p>A twisty cube puzzle for the browser, 2×2 to 7×7, with record solves to replay.</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/meikyuu/">Meikyuu <span lang="ja">迷宮</span></a><p>Mazes on square, hexagonal, triangular and circular grids, generated from a seed and solved with a finger or the mouse.</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/suido/">Suido <span lang="ja">水道</span></a><p>A pipe-connecting puzzle: turn the pieces until the water reaches every drain.</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/tobiishi/">Tobiishi <span lang="ja">飛び石</span></a><p>Peg solitaire with nine boards and seeded, solvable challenges.</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/tsunagi/">Tsunagi <span lang="ja">繋ぎ</span></a><p>A connect-the-pairs line puzzle in which every level has exactly one solution.</p></li>
-      </ul>
-      <h2>Games — dice &amp; random / <span lang="ja">ダイスと乱数</span></h2>
-      <ul>
-        <li><a href="https://johnmorrisdotca.github.io/korokoro/">Korokoro <span lang="ja">コロコロ</span></a><p>Dice with notation, exact odds, real sounds and the dice of many games.</p></li>
-        <li><a href="https://johnmorrisdotca.github.io/tane/">Tane <span lang="ja">種</span></a><p>Seeded random numbers and daily seeds, the same in every browser and on every server.</p></li>
-      </ul>
+      <header>
+        <div class="intro">
+          <h1>Packages<span lang="ja">パッケージ</span></h1>
+          <p class="slogan" data-text-en="55 small things to play, look up, draw and build with." data-text-ja="遊ぶ、調べる、描く、作る。55の小さなパッケージ。">55 small things to play, look up, draw and build with.</p>
+        </div>
+        <nav>
+          <kazoku-language-picker languages="en ja" address storage="packages.page.lang"></kazoku-language-picker>
+          <kazoku-menu which="menu" class="fam-menu"><div class="fam-menu-row"><span class="fam-menu-label" data-text-en="Theme" data-text-ja="テーマ">Theme</span><kazoku-theme-switch address storage="johnmorrisdotca.theme"></kazoku-theme-switch></div></kazoku-menu>
+        </nav>
+      </header>
+      <nav class="kinds" aria-label="Kinds"><a class="fam-button" href="#all" data-kind="all"><span data-text-en="Everything" data-text-ja="すべて">Everything</span><span class="count">55</span></a><a class="fam-button" href="#games" data-kind="games"><span data-text-en="Games" data-text-ja="ゲーム">Games</span><span class="count">19</span></a><a class="fam-button" href="#drawings" data-kind="drawings"><span data-text-en="Drawings" data-text-ja="図とイラスト">Drawings</span><span class="count">10</span></a><a class="fam-button" href="#lookups" data-kind="lookups"><span data-text-en="Look-ups" data-text-ja="辞典・データ">Look-ups</span><span class="count">8</span></a><a class="fam-button" href="#text" data-kind="text"><span data-text-en="Text tools" data-text-ja="テキストツール">Text tools</span><span class="count">6</span></a><a class="fam-button" href="#developer" data-kind="developer"><span data-text-en="Developer tools" data-text-ja="開発ツール">Developer tools</span><span class="count">3</span></a><a class="fam-button" href="#fonts" data-kind="fonts"><span data-text-en="Fonts" data-text-ja="フォント">Fonts</span><span class="count">5</span></a><a class="fam-button" href="#space" data-kind="space"><span data-text-en="Space Program X" data-text-ja="Space Program X">Space Program X</span><span class="count">4</span></a></nav>
+      <div class="hall">
+        <a class="show" id="show" href="https://johnmorrisdotca.github.io/wakusei-planets/">
+          <img id="show-picture" src="https://johnmorrisdotca.github.io/kazoku-ui/cards/large/wakusei-planets.webp" alt="" />
+          <span class="show-kind" id="show-kind"></span>
+          <strong><span id="show-name"></span> <span class="kana" id="show-kana" lang="ja"></span></strong>
+          <span class="show-says" id="show-says"></span>
+          <span class="show-more" id="show-more"></span>
+          <span class="fam-button" data-primary="true" data-text-en="Open" data-text-ja="開く">Open</span>
+        </a>
+        <ul class="wall" id="wall"><li data-kind="games"><a href="https://johnmorrisdotca.github.io/domino/" data-id="domino"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/domino.webp" alt="" loading="lazy" decoding="async"><span>Domino</span></a></li><li data-kind="games"><a href="https://johnmorrisdotca.github.io/gunjin/" data-id="gunjin"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/gunjin.webp" alt="" loading="lazy" decoding="async"><span>Gunjin</span></a></li><li data-kind="games"><a href="https://johnmorrisdotca.github.io/hitotsu/" data-id="hitotsu"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/hitotsu.webp" alt="" loading="lazy" decoding="async"><span>Hitotsu</span></a></li><li data-kind="games"><a href="https://johnmorrisdotca.github.io/houseki/" data-id="houseki"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/houseki.webp" alt="" loading="lazy" decoding="async"><span>Houseki</span></a></li><li data-kind="games"><a href="https://johnmorrisdotca.github.io/jarajara/" data-id="jarajara"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/jarajara.webp" alt="" loading="lazy" decoding="async"><span>Jarajara</span></a></li><li data-kind="games"><a href="https://johnmorrisdotca.github.io/jirai/" data-id="jirai"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/jirai.webp" alt="" loading="lazy" decoding="async"><span>Jirai</span></a></li><li data-kind="games"><a href="https://johnmorrisdotca.github.io/karakuri/" data-id="karakuri"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/karakuri.webp" alt="" loading="lazy" decoding="async"><span>Karakuri</span></a></li><li data-kind="games"><a href="https://johnmorrisdotca.github.io/kazu/" data-id="kazu"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/kazu.webp" alt="" loading="lazy" decoding="async"><span>Kazu</span></a></li><li data-kind="games"><a href="https://johnmorrisdotca.github.io/korokoro/" data-id="korokoro"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/korokoro.webp" alt="" loading="lazy" decoding="async"><span>Korokoro</span></a></li><li data-kind="games"><a href="https://johnmorrisdotca.github.io/kumimoji/" data-id="kumimoji"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/kumimoji.webp" alt="" loading="lazy" decoding="async"><span>Kumimoji</span></a></li><li data-kind="games"><a href="https://johnmorrisdotca.github.io/kyuubu/" data-id="kyuubu"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/kyuubu.webp" alt="" loading="lazy" decoding="async"><span>Kyuubu</span></a></li><li data-kind="games"><a href="https://johnmorrisdotca.github.io/meikyuu/" data-id="meikyuu"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/meikyuu.webp" alt="" loading="lazy" decoding="async"><span>Meikyuu</span></a></li><li data-kind="games"><a href="https://johnmorrisdotca.github.io/narabe/" data-id="narabe"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/narabe.webp" alt="" loading="lazy" decoding="async"><span>Narabe</span></a></li><li data-kind="games"><a href="https://johnmorrisdotca.github.io/sugoroku/" data-id="sugoroku"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/sugoroku.webp" alt="" loading="lazy" decoding="async"><span>Sugoroku</span></a></li><li data-kind="games"><a href="https://johnmorrisdotca.github.io/suido/" data-id="suido"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/suido.webp" alt="" loading="lazy" decoding="async"><span>Suido</span></a></li><li data-kind="games"><a href="https://johnmorrisdotca.github.io/tenka/" data-id="tenka"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/tenka.webp" alt="" loading="lazy" decoding="async"><span>Tenka</span></a></li><li data-kind="games"><a href="https://johnmorrisdotca.github.io/tobiishi/" data-id="tobiishi"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/tobiishi.webp" alt="" loading="lazy" decoding="async"><span>Tobiishi</span></a></li><li data-kind="games"><a href="https://johnmorrisdotca.github.io/toranpu/" data-id="toranpu"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/toranpu.webp" alt="" loading="lazy" decoding="async"><span>Toranpu</span></a></li><li data-kind="games"><a href="https://johnmorrisdotca.github.io/tsunagi/" data-id="tsunagi"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/tsunagi.webp" alt="" loading="lazy" decoding="async"><span>Tsunagi</span></a></li><li data-kind="drawings"><a href="https://johnmorrisdotca.github.io/chizu/" data-id="chizu"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/chizu.webp" alt="" loading="lazy" decoding="async"><span>Chizu</span></a></li><li data-kind="drawings"><a href="https://johnmorrisdotca.github.io/dougu-sports/" data-id="dougu-sports"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/dougu-sports.webp" alt="" loading="lazy" decoding="async"><span>Dougu Sports</span></a></li><li data-kind="drawings"><a href="https://johnmorrisdotca.github.io/fuda-cards/" data-id="fuda-cards"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/fuda-cards.webp" alt="" loading="lazy" decoding="async"><span>Fuda Cards</span></a></li><li data-kind="drawings"><a href="https://johnmorrisdotca.github.io/hako-devices/" data-id="hako-devices"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/hako-devices.webp" alt="" loading="lazy" decoding="async"><span>Hako Devices</span></a></li><li data-kind="drawings"><a href="https://johnmorrisdotca.github.io/hata/" data-id="hata"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/hata.webp" alt="" loading="lazy" decoding="async"><span>Hata</span></a></li><li data-kind="drawings"><a href="https://johnmorrisdotca.github.io/kamon-crests/" data-id="kamon-crests"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/kamon-crests.webp" alt="" loading="lazy" decoding="async"><span>Kamon Crests</span></a></li><li data-kind="drawings"><a href="https://johnmorrisdotca.github.io/koyomi-calendars/" data-id="koyomi-calendars"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/koyomi-calendars.webp" alt="" loading="lazy" decoding="async"><span>Koyomi Calendars</span></a></li><li data-kind="drawings"><a href="https://johnmorrisdotca.github.io/kyogijo-stadiums/" data-id="kyogijo-stadiums"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/kyogijo-stadiums.webp" alt="" loading="lazy" decoding="async"><span>Kyogijo Stadiums</span></a></li><li data-kind="drawings"><a href="https://johnmorrisdotca.github.io/senshu-jerseys/" data-id="senshu-jerseys"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/senshu-jerseys.webp" alt="" loading="lazy" decoding="async"><span>Senshu Jerseys</span></a></li><li data-kind="drawings"><a href="https://johnmorrisdotca.github.io/taisen-brackets/" data-id="taisen-brackets"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/taisen-brackets.webp" alt="" loading="lazy" decoding="async"><span>Taisen Brackets</span></a></li><li data-kind="lookups"><a href="https://johnmorrisdotca.github.io/bushu/" data-id="bushu"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/bushu.webp" alt="" loading="lazy" decoding="async"><span>Bushu</span></a></li><li data-kind="lookups"><a href="https://johnmorrisdotca.github.io/darekana/" data-id="darekana"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/darekana.webp" alt="" loading="lazy" decoding="async"><span>Darekana</span></a></li><li data-kind="lookups"><a href="https://johnmorrisdotca.github.io/jisho/" data-id="jisho"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/jisho.webp" alt="" loading="lazy" decoding="async"><span>Jisho</span></a></li><li data-kind="lookups"><a href="https://johnmorrisdotca.github.io/kinshu/" data-id="kinshu"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/kinshu.webp" alt="" loading="lazy" decoding="async"><span>Kinshu</span></a></li><li data-kind="lookups"><a href="https://johnmorrisdotca.github.io/kotoba/" data-id="kotoba"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/kotoba.webp" alt="" loading="lazy" decoding="async"><span>Kotoba</span></a></li><li data-kind="lookups"><a href="https://johnmorrisdotca.github.io/kuni/" data-id="kuni"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/kuni.webp" alt="" loading="lazy" decoding="async"><span>Kuni</span></a></li><li data-kind="lookups"><a href="https://johnmorrisdotca.github.io/meigen-sports/" data-id="meigen-sports"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/meigen-sports.webp" alt="" loading="lazy" decoding="async"><span>Meigen Sports</span></a></li><li data-kind="lookups"><a href="https://johnmorrisdotca.github.io/nanori/" data-id="nanori"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/nanori.webp" alt="" loading="lazy" decoding="async"><span>Nanori</span></a></li><li data-kind="text"><a href="https://johnmorrisdotca.github.io/address-plus/" data-id="address-plus"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/address-plus.webp" alt="" loading="lazy" decoding="async"><span>Address Plus</span></a></li><li data-kind="text"><a href="https://johnmorrisdotca.github.io/dokokana/" data-id="dokokana"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/dokokana.webp" alt="" loading="lazy" decoding="async"><span>Dokokana</span></a></li><li data-kind="text"><a href="https://johnmorrisdotca.github.io/hikidashi/" data-id="hikidashi"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/hikidashi.webp" alt="" loading="lazy" decoding="async"><span>Hikidashi</span></a></li><li data-kind="text"><a href="https://johnmorrisdotca.github.io/kirimoji/" data-id="kirimoji"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/kirimoji.webp" alt="" loading="lazy" decoding="async"><span>Kirimoji</span></a></li><li data-kind="text"><a href="https://johnmorrisdotca.github.io/korasiku/" data-id="korasiku"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/korasiku.webp" alt="" loading="lazy" decoding="async"><span>Korasiku</span></a></li><li data-kind="text"><a href="https://johnmorrisdotca.github.io/ludishtein/" data-id="ludishtein"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/ludishtein.webp" alt="" loading="lazy" decoding="async"><span>Ludishtein</span></a></li><li data-kind="developer"><a href="https://spxis.github.io/rest-in-pieces/" data-id="rest-in-pieces"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/rest-in-pieces.webp" alt="" loading="lazy" decoding="async"><span>REST in Pieces</span></a></li><li data-kind="developer"><a href="https://johnmorrisdotca.github.io/sumilabu-client/" data-id="sumilabu-client"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/sumilabu-client.webp" alt="" loading="lazy" decoding="async"><span>SumiLabu Client</span></a></li><li data-kind="developer"><a href="https://johnmorrisdotca.github.io/tane/" data-id="tane"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/tane.webp" alt="" loading="lazy" decoding="async"><span>Tane</span></a></li><li data-kind="fonts"><a href="https://johnmorrisdotca.github.io/asanova/" data-id="asanova"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/asanova.webp" alt="" loading="lazy" decoding="async"><span>Asanova</span></a></li><li data-kind="fonts"><a href="https://johnmorrisdotca.github.io/dotastra/" data-id="dotastra"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/dotastra.webp" alt="" loading="lazy" decoding="async"><span>Dotastra</span></a></li><li data-kind="fonts"><a href="https://johnmorrisdotca.github.io/kamon-font/" data-id="kamon-font"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/kamon-font.webp" alt="" loading="lazy" decoding="async"><span>Kamon Font</span></a></li><li data-kind="fonts"><a href="https://johnmorrisdotca.github.io/michroma-jp/" data-id="michroma-jp"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/michroma-jp.webp" alt="" loading="lazy" decoding="async"><span>Microma JP</span></a></li><li data-kind="fonts"><a href="https://johnmorrisdotca.github.io/moji-editor/" data-id="moji-editor"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/moji-editor.webp" alt="" loading="lazy" decoding="async"><span>Moji Editor</span></a></li><li data-kind="space"><a href="https://johnmorrisdotca.github.io/chikyu-earth/" data-id="chikyu-earth"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/chikyu-earth.webp" alt="" loading="lazy" decoding="async"><span>Chikyu Earth</span></a></li><li data-kind="space"><a href="https://johnmorrisdotca.github.io/hoshi-stars/" data-id="hoshi-stars"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/hoshi-stars.webp" alt="" loading="lazy" decoding="async"><span>Hoshi Stars</span></a></li><li data-kind="space"><a href="https://johnmorrisdotca.github.io/uchusen-rockets/" data-id="uchusen-rockets"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/uchusen-rockets.webp" alt="" loading="lazy" decoding="async"><span>Uchusen Rockets</span></a></li><li data-kind="space"><a href="https://johnmorrisdotca.github.io/wakusei-planets/" data-id="wakusei-planets"><img src="https://johnmorrisdotca.github.io/kazoku-ui/cards/wakusei-planets.webp" alt="" loading="lazy" decoding="async"><span>Wakusei Planets</span></a></li></ul>
+      </div>
+      <footer class="close"><div class="fam-end"><span>© John Morris</span><a href="https://github.com/johnmorrisdotca">GitHub</a><a href="https://www.npmjs.com/~johnmorrisdotca">npm</a></div></footer>
     </main>
+    <script>(function familyText() {
+  var root = document.documentElement;
+  // The shared parts carry both languages, so they follow <html lang> on every page without words of the page's own.
+  var say = function () {
+    var name = root.lang === "ja" ? "data-text-ja" : "data-text-en";
+    document.querySelectorAll("[data-text-en][data-text-ja]").forEach(function (el) { el.textContent = el.getAttribute(name); });
+    document.querySelectorAll("[data-label-en][data-label-ja]").forEach(function (el) { el.setAttribute("aria-label", el.getAttribute(root.lang === "ja" ? "data-label-ja" : "data-label-en")); });
+    // Links to the guides open them in the page's language: docs/index.html and docs/ja/index.html.
+    document.querySelectorAll("header a[href], .fam-page a[href]").forEach(function (el) {
+      var found = /^((?:\.{1,2}\/)*docs\/)(?:ja\/)?((?:index\.html)?(?:[?#].*)?)$/.exec(el.getAttribute("href"));
+      if (found !== null) el.setAttribute("href", found[1] + (root.lang === "ja" ? "ja/" : "") + found[2]);
+    });
+  };
+  new MutationObserver(say).observe(root, { attributes: true, attributeFilter: ["lang"] });
+  say();
+  document.addEventListener("click", function (event) {
+    var button = event.target.closest === undefined ? null : event.target.closest("[data-family-copy]");
+    if (button === null || !navigator.clipboard) return;
+    navigator.clipboard.writeText(button.getAttribute("data-family-copy")).then(function () {
+      button.textContent = root.lang === "ja" ? "コピーしました" : "Copied";
+      setTimeout(function () { button.textContent = root.lang === "ja" ? "コピー" : "Copy"; }, 1600);
+    }, function () { /* The line stays selectable. */ });
+  });
+})();
+(function familyTabs() {
+  var box = document.querySelector("[data-family-tabs]");
+  if (box === null) return;
+  var bar = box.querySelector("[role=tablist]");
+  var tabs = Array.prototype.slice.call(bar.querySelectorAll("[role=tab]"));
+  var open = function (tab) {
+    if (tab.getAttribute("aria-selected") === "true") return;
+    tabs.forEach(function (one) {
+      var on = one === tab;
+      one.setAttribute("aria-selected", String(on));
+      one.tabIndex = on ? 0 : -1;
+      document.getElementById(one.getAttribute("aria-controls")).hidden = !on;
+    });
+    bar.scrollLeft = tab.offsetLeft - (bar.clientWidth - tab.offsetWidth) / 2;
+    // A drawing made while its tab was hidden had no width to measure.
+    globalThis.dispatchEvent(new Event("resize"));
+    document.dispatchEvent(new CustomEvent("family-tab", { detail: { tab: tab.getAttribute("aria-controls") } }));
+  };
+  // The address names a tab, or something inside one: that tab opens.
+  var follow = function (first) {
+    var name = "";
+    try { name = decodeURIComponent(location.hash.slice(1)); } catch (error) { /* Not a name: the first tab stays. */ }
+    var target = name === "" ? null : document.getElementById(name);
+    var page = target === null ? null : target.closest(".fam-page");
+    if (page === null || !box.contains(page)) { if (name === "" && !first) open(tabs[0]); return; }
+    open(document.getElementById("tab-" + page.id));
+    if (target !== page) target.scrollIntoView();
+  };
+  tabs.forEach(function (tab, index) {
+    tab.addEventListener("click", function (event) {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      if (tab.getAttribute("aria-selected") !== "true") history.pushState(history.state, "", tab.getAttribute("href"));
+      open(tab);
+    });
+    tab.addEventListener("keydown", function (event) {
+      var to = event.key === "ArrowRight" ? index + 1 : event.key === "ArrowLeft" ? index - 1 : event.key === "Home" ? 0 : event.key === "End" ? tabs.length - 1 : null;
+      if (event.key === " ") { event.preventDefault(); tab.click(); return; }
+      if (to === null) return;
+      event.preventDefault();
+      var next = tabs[(to + tabs.length) % tabs.length];
+      next.focus({ preventScroll: true });
+      next.click();
+    });
+  });
+  globalThis.addEventListener("hashchange", function () { follow(false); });
+  globalThis.addEventListener("popstate", function () { follow(false); });
+  follow(true);
+})();
+var familyHelp = (function familyHelpSwitch() {
+  var KEY = "johnmorrisdotca.help";
+  var STYLE = ".fam-help{display:none;flex:1 1 100%;grid-column:1/-1;width:0;min-width:100%;margin:0;font-size:.8rem;line-height:1.35;font-weight:400;letter-spacing:0;text-transform:none;text-align:left;color:var(--muted)}html[data-help=on] .fam-help{display:block}.fam-felt .fam-help{color:inherit;opacity:.85}";
+  var style = document.createElement("style");
+  style.id = "family-help-style";
+  style.textContent = STYLE;
+  document.head.appendChild(style);
+  var root = document.documentElement;
+  var asked = new globalThis.URLSearchParams(location.search).get("help");
+  var kept = null;
+  try { kept = localStorage.getItem(KEY); } catch (error) { /* Without storage, Help starts off. */ }
+  var state = { on: asked === "on" || asked === "1" ? true : asked === "off" || asked === "0" ? false : kept === "on" };
+  var japanese = function () { return root.lang === "ja"; };
+  // An element's text in the page's language, or in the other language if there is none.
+  var words = function (el, name) {
+    var en = el.getAttribute("data-" + name + "-en");
+    var ja = el.getAttribute("data-" + name + "-ja");
+    return japanese() ? (ja !== null ? ja : en) : (en !== null ? en : ja);
+  };
+  var nearestRow = function (el) { return el.closest("[data-help-en],[data-help-ja]"); };
+  var refresh = function () {
+    document.querySelectorAll("[data-help-en],[data-help-ja]").forEach(function (row) {
+      var text = words(row, "help");
+      var line = null;
+      // A segmented choice is a pill, so its line goes after it. The same applies to a container that the page's script fills
+      // and whose children it counts, marked data-help-after. In any other row the line is the last child.
+      var under = row.classList.contains("fam-seg") || row.hasAttribute("data-help-after");
+      if (under) {
+        if (row.nextElementSibling !== null && row.nextElementSibling.classList.contains("fam-help")) line = row.nextElementSibling;
+      } else {
+        for (var at = 0; at < row.children.length; at += 1) if (row.children[at].classList.contains("fam-help")) line = row.children[at];
+      }
+      if (line === null) {
+        line = document.createElement("p");
+        line.className = "fam-help";
+        if (under) row.insertAdjacentElement("afterend", line); else row.appendChild(line);
+      }
+      if (line.textContent !== text) line.textContent = text;
+      // Each button in the row gets the row's line as hover text, unless it has its own.
+      row.querySelectorAll("button, [role=button]").forEach(function (button) {
+        if (nearestRow(button) !== row || button.hasAttribute("data-tip-en") || button.hasAttribute("data-tip-ja")) return;
+        if (button.hasAttribute("title") && !button.hasAttribute("data-help-title")) return;
+        if (button.getAttribute("title") !== text) button.setAttribute("title", text);
+        button.setAttribute("data-help-title", "");
+      });
+    });
+    document.querySelectorAll("[data-tip-en],[data-tip-ja]").forEach(function (el) {
+      var text = words(el, "tip");
+      if (el.getAttribute("title") !== text) el.setAttribute("title", text);
+    });
+  };
+  var pending = false;
+  var MARKED = "[data-help-en],[data-help-ja],[data-tip-en],[data-tip-ja]";
+  var isLine = function (node) { return node.nodeType === 1 && node.classList.contains("fam-help"); };
+  // Only refresh for changes inside a help row (its line or a button may have been removed or added) or that add a marked element.
+  // This ignores pictures that rebuild their nodes every frame, especially SVGs.
+  var matters = function (records) {
+    return records.some(function (record) {
+      var target = record.target;
+      if (target.closest("svg") !== null) return false;
+      var added = Array.prototype.slice.call(record.addedNodes);
+      if (nearestRow(target) !== null) return record.removedNodes.length > 0 || !added.every(isLine);
+      return added.some(function (node) { return node.nodeType === 1 && (node.matches(MARKED) || node.querySelector(MARKED) !== null); });
+    });
+  };
+  new MutationObserver(function (records) {
+    if (pending || !matters(records)) return;
+    pending = true;
+    requestAnimationFrame(function () { pending = false; refresh(); });
+  }).observe(document.body, { childList: true, subtree: true });
+  var show = function (on, keep) {
+    state.on = on;
+    root.dataset.help = on ? "on" : "off";
+    document.querySelectorAll("[data-help-switch]").forEach(function (button) { button.setAttribute("aria-pressed", String(on)); });
+    if (keep) {
+      try { localStorage.setItem(KEY, on ? "on" : "off"); } catch (error) { /* Not saved; still shown. */ }
+    }
+    document.dispatchEvent(new CustomEvent("family-help", { detail: { on: on } }));
+  };
+  document.querySelectorAll("[data-help-switch]").forEach(function (button) {
+    button.addEventListener("click", function () { show(!state.on, true); });
+  });
+  state.refresh = refresh;
+  state.set = function (on) { show(Boolean(on), true); };
+  show(state.on, false);
+  refresh();
+  return state;
+})();
+(function familyCloth() {
+  var CLOTHS = {"green":{"felt":"#2f5d4a","deep":"#1f4135","ink":"#f3efe4"},"blue":{"felt":"#2865a6","deep":"#1a4677","ink":"#f3efe4"},"red":{"felt":"#a3342e","deep":"#7a231f","ink":"#f3efe4"},"black":{"felt":"#2f3236","deep":"#1b1d20","ink":"#ece8dc"},"wood":{"felt":"#e2ba7a","deep":"#c4954f","ink":"#2b1d0e"}};
+  var KEY = "johnmorrisdotca.cloth";
+  var asked = new globalThis.URLSearchParams(location.search).get("cloth");
+  var kept = null;
+  try { kept = localStorage.getItem(KEY); } catch (error) { /* Without storage, the cloth starts green. */ }
+  var wear = function (name, keep) {
+    if (!Object.prototype.hasOwnProperty.call(CLOTHS, name)) name = "green";
+    var cloth = CLOTHS[name];
+    var root = document.documentElement.style;
+    root.setProperty("--felt", cloth.felt);
+    root.setProperty("--felt-deep", cloth.deep);
+    root.setProperty("--felt-ink", cloth.ink);
+    document.documentElement.dataset.cloth = name;
+    document.querySelectorAll("[data-cloth]").forEach(function (patch) {
+      if (patch === document.documentElement) return;
+      var chosen = patch.dataset.cloth === name;
+      patch.setAttribute("aria-checked", String(chosen));
+      // The patch is the middle 28 pixels of a 44-pixel button: the selected one has a ring close around it.
+      patch.style.outline = chosen ? "2px solid currentColor" : "none";
+      patch.style.outlineOffset = "-5px";
+    });
+    if (keep) {
+      try { localStorage.setItem(KEY, name); } catch (error) { /* Not saved; still applied. */ }
+      var query = new globalThis.URLSearchParams(location.search);
+      if (name === "green") query.delete("cloth"); else query.set("cloth", name);
+      var search = query.toString();
+      globalThis.history.replaceState(history.state, "", location.pathname + (search ? "?" + search : "") + location.hash);
+    }
+    document.dispatchEvent(new CustomEvent("family-cloth", { detail: { cloth: name, colours: cloth } }));
+  };
+  document.querySelectorAll("button[data-cloth]").forEach(function (patch) {
+    patch.addEventListener("click", function () { wear(patch.dataset.cloth, true); });
+  });
+  wear(asked !== null ? asked : kept !== null ? kept : "green", false);
+})();
+function familyLanguage(options) {
+  var SHARED = {"en":{"family":"The family:","licence":"MIT","app":"An app that runs on your own computer","menu_language":"Language","menu_theme":"Theme","help":"Help","helpTip":"Show a short explanation under each option","cloth":"Table colour","cloth_green":"Green","cloth_blue":"Blue","cloth_red":"Red","cloth_black":"Black","cloth_wood":"Wood","family_games":"Games","family_drawings":"Drawings","family_lookups":"Look-ups","family_text":"Text tools","family_developer":"Developer tools","family_fonts":"Fonts","family_space":"Space Program X"},"ja":{"family":"ファミリー：","licence":"MIT","app":"自分のパソコンで動くアプリです","menu_language":"言語","menu_theme":"テーマ","help":"説明","helpTip":"各項目の下に、その使い方を短く表示します","cloth":"テーブルの色","cloth_green":"緑","cloth_blue":"青","cloth_red":"赤","cloth_black":"黒","cloth_wood":"木目","family_games":"ゲーム","family_drawings":"図とイラスト","family_lookups":"辞典・データ","family_text":"テキストツール","family_developer":"開発ツール","family_fonts":"フォント","family_space":"Space Program X"}};
+  var KEY = options.id + ".page.lang";
+  var asked = new globalThis.URLSearchParams(location.search).get("lang");
+  if (asked !== "ja" && asked !== "en") asked = null;
+  var kept = null;
+  try { kept = localStorage.getItem(KEY); } catch (error) { /* Without storage, the browser's language is used. */ }
+  var pick = function (tag) { return String(tag).toLowerCase().indexOf("ja") === 0 ? "ja" : "en"; };
+  var state = { lang: asked !== null ? asked : kept === "ja" || kept === "en" ? kept : pick(navigator.language), asked: asked };
+  var word = function (key) {
+    var own = options.words[state.lang] || {};
+    return key in own ? own[key] : SHARED[state.lang][key];
+  };
+  state.word = word;
+  state.say = function () {
+    document.documentElement.lang = state.lang;
+    document.querySelectorAll("[data-say]").forEach(function (el) { var text = word(el.dataset.say); if (text !== undefined) el.textContent = text; });
+    document.querySelectorAll("[data-say-label]").forEach(function (el) { var text = word(el.dataset.sayLabel); if (text !== undefined) el.setAttribute("aria-label", text); });
+    document.querySelectorAll("[data-say-placeholder]").forEach(function (el) { var text = word(el.dataset.sayPlaceholder); if (text !== undefined) el.setAttribute("placeholder", text); });
+    document.querySelectorAll("[data-say-title]").forEach(function (el) { var text = word(el.dataset.sayTitle); if (text !== undefined) el.setAttribute("title", text); });
+    familyHelp.refresh();
+    var note = document.getElementById("unreviewed");
+    if (note !== null) note.hidden = state.lang !== "ja";
+  };
+  var follow = function (lang) {
+    state.lang = lang === "ja" ? "ja" : "en";
+    state.say();
+    if (typeof options.onChange === "function") options.onChange(state.lang);
+  };
+  state.set = function (lang) {
+    var picker = document.querySelector("kazoku-language-picker");
+    try { localStorage.setItem(KEY, lang === "ja" ? "ja" : "en"); } catch (error) { /* Not saved; still switched. */ }
+    follow(lang);
+    if (picker !== null && picker.value !== state.lang) picker.value = state.lang;
+  };
+  document.addEventListener("kazoku-languagechange", function (event) {
+    if (event.detail.lang !== state.lang && (event.detail.lang === "ja" || event.detail.lang === "en")) follow(event.detail.lang);
+  });
+  state.say();
+  return state;
+}
+var ABOUT = {"domino":{"name":"Domino","kana":"ドミノ","en":"Dominoes and Mexican Train, at one table.","ja":"ドミノとメキシカントレインを、ひとつのテーブルで。","more":"","moreJa":"","kind":"Games","kindJa":"ゲーム"},"gunjin":{"name":"Gunjin","kana":"軍人","en":"Hidden ranks, passed across one device.","ja":"駒を伏せて勝負。1台の端末を回して遊ぼう。","more":"Five strategy games with hidden ranks, played by passing one device.","moreJa":"","kind":"Games","kindJa":"ゲーム"},"hitotsu":{"name":"Hitotsu","kana":"一つ","en":"Match the colour, empty your hand.","ja":"色を合わせて、手札をなくそう。","more":"A shedding game with coloured cards for two to eight players, with common house rules.","moreJa":"","kind":"Games","kindJa":"ゲーム"},"houseki":{"name":"Houseki","kana":"宝石","en":"Match the gems, watch them fall.","ja":"宝石をそろえて、どんどん消そう。","more":"Gem and stone matching puzzles: falling triplets, stone collapse, colour chains and gem swap.","moreJa":"","kind":"Games","kindJa":"ゲーム"},"jarajara":{"name":"Jarajara","kana":"ジャラジャラ","en":"Mahjong tiles to draw, stack and match.","ja":"麻雀牌を描いて、積んで、そろえよう。","more":"Mahjong tiles as SVG, stacked layouts, and the tile-matching solitaire Awase.","moreJa":"","kind":"Games","kindJa":"ゲーム"},"jirai":{"name":"Jirai","kana":"地雷","en":"Minesweeper you never have to guess.","ja":"運に頼らず解けるマインスイーパー。","more":"Minesweeper on shaped grids with verified no-guess boards.","moreJa":"","kind":"Games","kindJa":"ゲーム"},"karakuri":{"name":"Karakuri","kana":"からくり","en":"Eight quick puzzles: pull, cut, slide and pour.","ja":"引く、切る、滑らせる、注ぐ。8つのミニパズル。","more":"Eight hyper-casual puzzle games, some of them physics: draw a shield, pull pins, cut ropes, slide blocks, pour tubes.","moreJa":"","kind":"Games","kindJa":"ゲーム"},"kazu":{"name":"Kazu","kana":"数","en":"Sudoku and its number-puzzle cousins.","ja":"ナンプレと、その仲間の数字パズル。","more":"Grid number puzzles: Sudoku and its variants, Futoshiki and Skyscrapers.","moreJa":"","kind":"Games","kindJa":"ゲーム"},"korokoro":{"name":"Korokoro","kana":"コロコロ","en":"Real dice, with the odds of every roll.","ja":"本物のようなダイスと、出目ごとの確率。","more":"Dice with notation, exact odds, real sounds and the dice of many games.","moreJa":"","kind":"Games","kindJa":"ゲーム"},"kumimoji":{"name":"Kumimoji","kana":"組み文字","en":"A fast crossword race, in English and kana.","ja":"英語でもかなでも遊べる、スピード勝負のクロスワード。","more":"A fast crossword tile game in English and Japanese kana.","moreJa":"","kind":"Games","kindJa":"ゲーム"},"kyuubu":{"name":"Kyuubu","kana":"キューブ","en":"Twist a cube, from 2×2 to 7×7.","ja":"2×2から7×7まで、キューブを回そう。","more":"A twisty cube puzzle for the browser, 2×2 to 7×7, with record solves to replay.","moreJa":"","kind":"Games","kindJa":"ゲーム"},"meikyuu":{"name":"Meikyuu","kana":"迷宮","en":"Mazes in squares, hexagons, triangles and circles.","ja":"四角、六角、三角、円形の迷路。","more":"Mazes on square, hexagonal, triangular and circular grids, generated from a seed and solved with a finger or the mouse.","moreJa":"","kind":"Games","kindJa":"ゲーム"},"narabe":{"name":"Narabe","kana":"並べ","en":"From gomoku to Go, on one board.","ja":"五目並べから囲碁まで、ひとつの盤で。","more":"One rules engine for abstract board games, from gomoku and Reversi to Go and checkers.","moreJa":"","kind":"Games","kindJa":"ゲーム"},"sugoroku":{"name":"Sugoroku","kana":"双六","en":"Backgammon, with the doubling cube.","ja":"ダブリングキューブも使えるバックギャモン。","more":"Backgammon and its variants, with the doubling cube and match play.","moreJa":"","kind":"Games","kindJa":"ゲーム"},"suido":{"name":"Suido","kana":"水道","en":"Turn the pipes until the water arrives.","ja":"水が届くまで、パイプを回そう。","more":"A pipe-connecting puzzle: turn the pieces until the water reaches every drain.","moreJa":"","kind":"Games","kindJa":"ゲーム"},"tenka":{"name":"Tenka","kana":"天下","en":"Conquer the world, two to six players.","ja":"2人から6人で、世界を取り合おう。","more":"A world conquest game for two to six players, on a map of the real world.","moreJa":"","kind":"Games","kindJa":"ゲーム"},"tobiishi":{"name":"Tobiishi","kana":"飛び石","en":"Jump the pegs until one is left.","ja":"最後の1本になるまで、ペグを跳び越えよう。","more":"Peg solitaire with nine boards and seeded, solvable challenges.","moreJa":"","kind":"Games","kindJa":"ゲーム"},"toranpu":{"name":"Toranpu","kana":"トランプ","en":"A deck of cards, and someone to play against.","ja":"トランプひと組と、遊び相手。","more":"A deck of playing cards, card games with computer players, and solitaire games.","moreJa":"","kind":"Games","kindJa":"ゲーム"},"tsunagi":{"name":"Tsunagi","kana":"繋ぎ","en":"Connect the pairs. There is only one way.","ja":"同じ印どうしをつなごう。答えはひとつだけ。","more":"A connect-the-pairs line puzzle in which every level has exactly one solution.","moreJa":"","kind":"Games","kindJa":"ゲーム"},"chizu":{"name":"Chizu","kana":"地図","en":"Maps of the world, country by country.","ja":"世界の地図を、国ごとに。","more":"Maps of the world and of countries' regions, in English and Japanese, with a quiz and callouts.","moreJa":"","kind":"Drawings","kindJa":"図とイラスト"},"dougu-sports":{"name":"Dougu Sports","kana":"道具","en":"The ball, the gear and the trophy of every sport.","ja":"スポーツごとのボール、用具、トロフィー。","more":"Sports emblems as SVG: trophies, medals, crests, and the ball and gear of every sport, with optional 3D rotation.","moreJa":"","kind":"Drawings","kindJa":"図とイラスト"},"fuda-cards":{"name":"Fuda Cards","kana":"札","en":"Collectible cards with real thickness and foil.","ja":"厚みも箔の輝きもあるコレクションカード。","more":"Frames for collectible cards, with real thickness, foil, stacks, wear and a binder, as two web components.","moreJa":"コレクション用のカード枠。実物のような厚み、箔押し、カードの山、使い込んだ傷み、バインダーを、2つのWebコンポーネントで再現します。","kind":"Drawings","kindJa":"図とイラスト"},"hako-devices":{"name":"Hako Devices","kana":"箱","en":"Computers and consoles, drawn to scale.","ja":"パソコンやゲーム機を、縮尺どおりの図で。","more":"Line drawings and 3D views of computers, phones, consoles and NAS boxes, based on published dimensions.","moreJa":"公開された寸法から、コンピューター、スマートフォン、ゲーム機、NASの線画と3Dビューを描きます。","kind":"Drawings","kindJa":"図とイラスト"},"hata":{"name":"Hata","kana":"旗","en":"Flags of every country, in their true proportions.","ja":"世界の国旗を、正しい縦横比で。","more":"Country and regional flags as SVG, at their true proportions and keyed by ISO code.","moreJa":"国と行政区画の旗を、実際の縦横比のSVGで収録。ISOコードで引けます。","kind":"Drawings","kindJa":"図とイラスト"},"kamon-crests":{"name":"Kamon Crests","kana":"家紋","en":"Japanese family crests, drawn from their geometry.","ja":"図形を組み合わせて描いた、日本の家紋。","more":"Japanese family crests as SVG, drawn from their geometric construction, searchable by part, with an animation of the construction.","moreJa":"日本の家紋を、割付から描いたSVGで収録。構成部品で検索でき、作図の過程をアニメーションで見られます。","kind":"Drawings","kindJa":"図とイラスト"},"koyomi-calendars":{"name":"Koyomi Calendars","kana":"暦","en":"Calendar pages that turn, day by day.","ja":"一日ずつめくれるカレンダー。","more":"Calendar-page icons and full months as SVG, in light and dark, with a page that turns from one day to the next.","moreJa":"","kind":"Drawings","kindJa":"図とイラスト"},"kyogijo-stadiums":{"name":"Kyogijo Stadiums","kana":"競技場","en":"Sports fields, drawn to scale.","ja":"競技場を、縮尺どおりの図で。","more":"Sports fields, rinks, courts and ballparks drawn to scale as SVG, with the teams and the score on them.","moreJa":"","kind":"Drawings","kindJa":"図とイラスト"},"senshu-jerseys":{"name":"Senshu Jerseys","kana":"選手","en":"Sports jerseys, front and back.","ja":"スポーツのユニフォームを、前からも後ろからも。","more":"Sports jerseys, sweaters, kits, caps, helmets and retired-number banners as SVG, front and back, with optional 2.5D rotation.","moreJa":"","kind":"Drawings","kindJa":"図とイラスト"},"taisen-brackets":{"name":"Taisen Brackets","kana":"対戦","en":"A list of matches in, a tournament bracket out.","ja":"試合の一覧から、トーナメント表を。","more":"Tournament brackets for any sport, drawn as SVG from a list of matches.","moreJa":"","kind":"Drawings","kindJa":"図とイラスト"},"bushu":{"name":"Bushu","kana":"部首","en":"Find a kanji by its parts.","ja":"部品から漢字を探そう。","more":"","moreJa":"","kind":"Look-ups","kindJa":"辞典・データ"},"darekana":{"name":"Darekana","kana":"誰かな","en":"Who carries this Japanese name?","ja":"この名字を名乗るのは、だれかな？","more":"Japanese family names, their readings, characters, crests and historical bearers.","moreJa":"日本の名字の読み方、漢字の意味、家紋、歴史上の人物を調べます。","kind":"Look-ups","kindJa":"辞典・データ"},"jisho":{"name":"Jisho","kana":"辞書","en":"Look up a Japanese word by sound or by sight.","ja":"読みからも表記からも引ける日本語辞書。","more":"Japanese words, looked up by reading or written form, and the grades, JLPT levels, readings and look-alike pairs of 2,999 kanji.","moreJa":"日本語の単語を読みや表記から引け、2,999字の漢字の学年、JLPTレベル、読み、形の似た漢字の組も収録。","kind":"Look-ups","kindJa":"辞典・データ"},"kinshu":{"name":"Kinshu","kana":"金種","en":"The world's money, down to the coins.","ja":"世界のお金を、小さな硬貨まで。","more":"The world's currencies: names, symbols, coins and notes, where each is used, and daily exchange rates.","moreJa":"世界の通貨を、名前・記号・硬貨・紙幣・使われている国と、毎日の為替レートつきで収録。","kind":"Look-ups","kindJa":"辞典・データ"},"kotoba":{"name":"Kotoba","kana":"言葉","en":"Word lists and rules for word games.","ja":"言葉遊びのための単語リストとルール。","more":"Word lists and word-game rules in English, French, German and Japanese.","moreJa":"","kind":"Look-ups","kindJa":"辞典・データ"},"kuni":{"name":"Kuni","kana":"国","en":"Countries and their regions, in English and Japanese.","ja":"世界の国と地域を、英語と日本語で。","more":"Countries and their regions, with ISO codes and names in English and Japanese.","moreJa":"世界の国と行政区画を、ISOコードと英語・日本語の名称つきで収録。","kind":"Look-ups","kindJa":"辞典・データ"},"meigen-sports":{"name":"Meigen Sports","kana":"名言","en":"What they said, and what happened on this day.","ja":"スポーツの名言と、今日は何の日。","more":"","moreJa":"","kind":"Look-ups","kindJa":"辞典・データ"},"nanori":{"name":"Nanori","kana":"名乗り","en":"Japanese names for tests, as common as in real life.","ja":"よくある名前ほどよく出る、テスト用の日本人名。","more":"Japanese names for test data, weighted by real frequency.","moreJa":"テストデータ用の日本人の名前を、実在する名前から作ります。よくある名前ほど出やすくなっています。読み・ローマ字・生まれた時代つきで、名前を扱うのに便利な関数もあります。","kind":"Look-ups","kindJa":"辞典・データ"},"address-plus":{"name":"Address Plus","kana":"アドレスプラス","en":"Postal addresses, read and checked.","ja":"住所を項目に分けて、チェック。","more":"Parse, check and format postal addresses of the United States, Canada, Japan and other countries.","moreJa":"アメリカ、カナダ、日本など、各国の住所を解析・検証・整形。","kind":"Text tools","kindJa":"テキストツール"},"dokokana":{"name":"Dokokana","kana":"どこかな","en":"Find a Japanese name, however it is typed.","ja":"どう入力しても見つかる、日本の名前。","more":"Japanese name search: finds a name however it is typed, in kanji, kana or Latin letters, also half typed or misspelled.","moreJa":"漢字、かな、ローマ字のどれで入力しても、日本人の名前を見つけます。入力の途中でも、打ち間違いがあっても見つかります。","kind":"Text tools","kindJa":"テキストツール"},"hikidashi":{"name":"Hikidashi","kana":"引き出し","en":"Small tools for everyday Japanese text.","ja":"ふだんの日本語に役立つ、小さな道具。","more":"Small tools for Japanese text: era dates, kanji numerals, readings and sentence difficulty.","moreJa":"","kind":"Text tools","kindJa":"テキストツール"},"kirimoji":{"name":"Kirimoji","kana":"切り文字","en":"Japanese text, split into words with their readings.","ja":"日本語の文を、読みがな付きの単語に。","more":"Japanese text split into words, with readings, dictionary forms, parts of speech and furigana, from a 1.5 MB download.","moreJa":"日本語の文章を単語に分け、読み、辞書形、品詞を調べます。ふりがなとローマ字も出せます。ダウンロードは1.5 MBです。","kind":"Text tools","kindJa":"テキストツール"},"korasiku":{"name":"Korasiku","kana":"コラシック","en":"Thousands of names, found in any text.","ja":"どんな文章からも、何千もの名前を発見。","more":"Every place where any of thousands of names or terms appears in a text, also when a term is misspelled.","moreJa":"何千もの名前や用語が文章のどこに出てくるかを、打ち間違いも含めてまとめて見つけます。","kind":"Text tools","kindJa":"テキストツール"},"ludishtein":{"name":"Ludishtein","kana":"ルーディシュタイン","en":"Fuzzy matching in microseconds, even in a long list.","ja":"長いリストでも、あいまい検索が一瞬で。","more":"The closest word in a long list, in microseconds, with near-duplicates, similarity scores and differences between two strings.","moreJa":"長いリストから、いちばん近い単語を数マイクロ秒で探します。重複チェック、類似度のスコア、二つの文字列の違いの表示もできます。","kind":"Text tools","kindJa":"テキストツール"},"rest-in-pieces":{"name":"REST in Pieces","kana":"レスト・イン・ピーシーズ","en":"A practice API, slow and broken on demand.","ja":"遅延もエラーも思いのままの、練習用API。","more":"Seeded test data and REST APIs for frontend development, with simulated latency and errors.","moreJa":"フロントエンド開発向けの、シード値で再現できるテストデータとREST API（遅延・エラーの再現つき）。","kind":"Developer tools","kindJa":"開発ツール"},"sumilabu-client":{"name":"SumiLabu Client","kana":"スミラブ・クライアント","en":"Your ticket board, from your own code.","ja":"自分のコードから使える、チケットボード。","more":"A client for the SumiLabu ticket board and telemetry, with typed calls, a sender whose errors never stop your program, and the sumilabu-task command.","moreJa":"SumiLabuのチケットボードとテレメトリー用のクライアントです。型の付いた呼び出し、失敗しても呼び出し元を止めない送信機能、sumilabu-taskコマンドがあります。","kind":"Developer tools","kindJa":"開発ツール"},"tane":{"name":"Tane","kana":"種","en":"Random numbers that come out the same everywhere.","ja":"どこで動かしても、同じ乱数。","more":"Seeded random numbers and daily seeds, the same in every browser and on every server.","moreJa":"","kind":"Developer tools","kindJa":"開発ツール"},"asanova":{"name":"Asanova","kana":"アサノヴァ","en":"Space-age letters in English and Japanese.","ja":"宇宙時代の文字を、英語と日本語で。","more":"A single-case display font in two weights for Latin letters, hiragana and katakana, inspired by NASA's 1975 lettering.","moreJa":"欧文（大文字のみ）、ひらがな、カタカナがそろった見出し用書体で、太さは2種類あります。NASAの1975年の文字デザインをヒントにしています。","kind":"Fonts","kindJa":"フォント"},"dotastra":{"name":"Dotastra","kana":"ドタストラ","en":"A space-age alphabet of bars and dots.","ja":"棒と点だけでできた、宇宙時代の文字。","more":"A sci-fi font imagined in childhood, inspired by V, Star Wars and Star Trek, and brought to life after Asanova and Microma JP. Most characters take two to four strokes, and the numbers and kana follow patterns you can memorize.","moreJa":"『V』『スター・ウォーズ』『スター・トレック』に影響を受けて子どものころに考え、Asanova と Microma JP のあとに形にした、SF風のフォントです。ほとんどの文字は2〜4画で、数字やかなには覚えやすい決まりがあります。","kind":"Fonts","kindJa":"フォント"},"kamon-font":{"name":"Kamon Font","kana":"家紋フォント","en":"Japanese family crests you can type.","ja":"キーボードで打てる日本の家紋。","more":"Japanese family crests as an installable font and small web fonts, with a search and a builder.","moreJa":"日本の家紋を収録したフォントです。パソコンにインストールでき、ウェブ用の小さなフォントもあります。検索と、家紋を並べるツールも付いています。","kind":"Fonts","kindJa":"フォント"},"michroma-jp":{"name":"Microma JP","kana":"ミクロマ","en":"Wide letters for ships and planets.","ja":"宇宙船や惑星に似合う、横長の文字。","more":"A wide display font with Latin letters, hiragana and katakana, for ship names, hull markings and planet labels.","moreJa":"欧文、ひらがな、カタカナがそろった横長の見出し用書体で、船名や船体の文字、惑星名に使えます。","kind":"Fonts","kindJa":"フォント"},"moji-editor":{"name":"Moji Editor","kana":"文字エディター","en":"Draw a font from its lines.","ja":"線からフォントを描こう。","more":"An open-source glyph editor for fonts drawn from code: drag the lines and curves of a letter, compare drafts and make comparison sheets.","moreJa":"コードで描くフォントのための、オープンソースのエディターです。文字の線や曲線をドラッグして直したり、下書きを比べたり、比較用の画像を作ったりできます。","kind":"Fonts","kindJa":"フォント"},"chikyu-earth":{"name":"Chikyu Earth","kana":"地球","en":"A globe that turns at the Earth's real speed.","ja":"本物の地球と同じ速さで回る地球儀。","more":"A line-drawn globe that rotates at the Earth's real speed, with an optional realistic view from space and markers for any place.","moreJa":"","kind":"Space Program X","kindJa":"Space Program X"},"hoshi-stars":{"name":"Hoshi Stars","kana":"星","en":"Every star you can see without a telescope.","ja":"望遠鏡なしで見える、すべての星。","more":"The stars you can see without a telescope, with names, colours and distances, the constellations with their lines and boundaries, and the Messier objects, drawn on any of seven sky maps.","moreJa":"肉眼で見える星の名前・色・距離、星座の線と境界、メシエ天体を収録。7種類の星図で描けます。","kind":"Space Program X","kindJa":"Space Program X"},"uchusen-rockets":{"name":"Uchusen Rockets","kana":"宇宙船","en":"Rockets you can turn and take apart.","ja":"回して、分解できるロケット。","more":"Rockets drawn from sourced dimensions, as line drawings and 3D views that you can rotate and take apart, with a check that the parts of a rocket fit together.","moreJa":"出典つきの寸法をもとに、ロケットを線画と3Dで描きます。回したり分解したりでき、部品どうしがきちんと組み合うかも確かめられます。","kind":"Space Program X","kindJa":"Space Program X"},"wakusei-planets":{"name":"Wakusei Planets","kana":"惑星","en":"The Sun, the planets and their moons, as they really turn.","ja":"本物どおりに回る、太陽と惑星と衛星。","more":"The Sun, the planets and their moons, as line drawings, shaded drawings and painted surface maps, with their real sizes, tilt and rotation.","moreJa":"太陽・惑星・衛星を、線画・陰影つきの絵・表面の地図で描きます。実際の大きさ・傾き・自転つき。","kind":"Space Program X","kindJa":"Space Program X"}};
+var CARDS = "https://johnmorrisdotca.github.io/kazoku-ui/cards/";
+var KINDS = ["games","drawings","lookups","text","developer","fonts","space"];
+(function packagesPage() {
+  var wall = document.getElementById("wall"), shown = "";
+  var put = function (name, text) { document.getElementById(name).textContent = text; };
+  var show = function (id) {
+    var one = ABOUT[id], ja = document.documentElement.lang === "ja", link = wall.querySelector('[data-id="' + id + '"]');
+    if (shown !== id) document.getElementById("show-picture").src = CARDS + "large/" + id + ".webp";
+    shown = id;
+    document.getElementById("show").href = link.href;
+    put("show-kind", ja ? one.kindJa : one.kind);
+    put("show-name", one.name);
+    put("show-kana", one.kana);
+    put("show-says", ja ? one.ja : one.en);
+    put("show-more", ja ? one.moreJa : one.more);
+    wall.querySelectorAll("a").forEach(function (each) { each.toggleAttribute("data-shown", each === link); });
+  };
+  var choose = function () {
+    var kind = location.hash.slice(1);
+    if (KINDS.indexOf(kind) < 0) kind = "all";
+    document.body.dataset.kind = kind;
+    document.querySelectorAll(".kinds a").forEach(function (each) { if (each.dataset.kind === kind) { each.setAttribute("aria-current", "true"); each.parentElement.scrollLeft = each.offsetLeft - (each.parentElement.clientWidth - each.offsetWidth) / 2; } else each.removeAttribute("aria-current"); });
+    wall.querySelectorAll("li").forEach(function (each) { each.toggleAttribute("data-dim", kind !== "all" && each.dataset.kind !== kind); });
+    show(kind === "all" ? "wakusei-planets" : wall.querySelector("li:not([data-dim]) a").dataset.id);
+  };
+  document.querySelectorAll(".kinds a").forEach(function (each) {
+    each.addEventListener("click", function (event) {
+      if (event.metaKey || event.ctrlKey || event.shiftKey) return;
+      event.preventDefault();
+      history.pushState(null, "", each.getAttribute("href"));
+      choose();
+    });
+  });
+  ["pointerover", "focusin"].forEach(function (type) {
+    wall.addEventListener(type, function (event) {
+      var link = event.target.closest("a");
+      if (link !== null && !link.parentElement.hasAttribute("data-dim")) show(link.dataset.id);
+    });
+  });
+  addEventListener("popstate", choose);
+  addEventListener("hashchange", choose);
+  new MutationObserver(function () { show(shown); }).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
+  choose();
+})();
+familyLanguage({ id: "packages", words: { en: {}, ja: {} } });</script>
+    <script type="module" src="kazoku-parts.js"></script>
   </body>
 </html>
